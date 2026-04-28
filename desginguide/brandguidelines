@@ -1,0 +1,31 @@
+Colors
+Primary:
+#ADD8FF
+Accent:
+#0066CC
+Background:
+#F5F5F7
+Text Primary:
+#1D1D1F
+Link:
+#0066CC
+Fonts
+SF Pro Text(body)
+SF Pro Display(heading)
+Helvetica Neue(unknown)
+Arial(unknown)
+Typography
+primary: SF Pro Text
+heading: SF Pro Display
+h1: 80px
+h2: 12px
+body: 24px
+Spacing
+Base Unit:
+8
+Border Radius:
+0px
+Personality
+Tone: modern
+Energy: medium
+Audience: tech-savvy consumers

@@ -1,0 +1,61 @@
+{
+  "articles": [
+    {
+      "id": "openai-and-microsoft-new-open-relationship",
+      "title": "OpenAI and Microsoft's new open relationshipPLUS: Set up AI teammates with ChatGPT Workspace AgentsZach Mink, +4",
+      "link": "https://www.therundown.ai/p/openai-and-microsoft-new-open-relationship",
+      "source": "The AI Rundown",
+      "summary": "PLUS: Set up AI teammates with ChatGPT Workspace Agents",
+      "published_at": "2026-04-28T15:25:09.322218",
+      "is_saved": false,
+      "image_url": ""
+    },
+    {
+      "id": "deepseek-resurfaces-with-cheap-capable-v4",
+      "title": "DeepSeek resurfaces with cheap, capable V4PLUS: How to do a brand refresh with Claude DesignZach Mink, +4",
+      "link": "https://www.therundown.ai/p/deepseek-resurfaces-with-cheap-capable-v4",
+      "source": "The AI Rundown",
+      "summary": "PLUS: How to do a brand refresh with Claude Design",
+      "published_at": "2026-04-28T15:25:09.322218",
+      "is_saved": false,
+      "image_url": ""
+    },
+    {
+      "id": "openai-spud-dethrones-claude-on-the-frontier",
+      "title": "OpenAI's 'Spud' dethrones Claude on the frontierPLUS: Get a personal newspaper brief every morning with ClaudeZach Mink, +4",
+      "link": "https://www.therundown.ai/p/openai-spud-dethrones-claude-on-the-frontier",
+      "source": "The AI Rundown",
+      "summary": "PLUS: Get a personal newspaper brief every morning with Claude",
+      "published_at": "2026-04-28T15:25:09.322218",
+      "is_saved": false,
+      "image_url": ""
+    },
+    {
+      "id": "anthropic-locked-down-mythos-leaks",
+      "title": "Anthropic's locked-down Mythos leaksPLUS: Use this two-step dictation strategy to write better docsZach Mink, +4",
+      "link": "https://www.therundown.ai/p/anthropic-locked-down-mythos-leaks",
+      "source": "The AI Rundown",
+      "summary": "PLUS: Use this two-step dictation strategy to write better docs",
+      "published_at": "2026-04-28T15:25:09.322218",
+      "is_saved": false,
+      "image_url": ""
+    },
+    {
+      "id": "openai-reclaims-the-image-crown",
+      "title": "OpenAI reclaims the image crownPLUS: Build a daily command center with Claude Live ArtifactsZach Mink, +4",
+      "link": "https://www.therundown.ai/p/openai-reclaims-the-image-crown",
+      "source": "The AI Rundown",
+      "summary": "PLUS: Build a daily command center with Claude Live Artifacts",
+      "published_at": "2026-04-28T15:25:09.322218",
+      "is_saved": false,
+      "image_url": ""
+    }
+  ],
+  "metadata": {
+    "last_updated": "2026-04-28T15:25:09.369623",
+    "sources_queried": [
+      "The AI Rundown",
+      "Reddit"
+    ]
+  }
+}

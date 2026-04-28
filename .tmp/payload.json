@@ -1,0 +1,162 @@
+{
+  "articles": [
+    {
+      "id": "rundown-openai-and-microsoft-new-open-relationship",
+      "title": "OpenAI and Microsoft's new open relationshipPLUS: Set up AI teammates with ChatGPT Workspace AgentsZach Mink, +4",
+      "link": "https://www.therundown.ai/p/openai-and-microsoft-new-open-relationship",
+      "source": "The Rundown",
+      "summary": "PLUS: Set up AI teammates with ChatGPT Workspace Agents",
+      "published_at": "2026-04-28T16:45:50.792927+00:00",
+      "is_saved": false,
+      "image_url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/2960de15-6de4-4c83-8234-d2c8ef6b44d5/oaidistractedmeme.jpg?t=1777335592"
+    },
+    {
+      "id": "rundown-deepseek-resurfaces-with-cheap-capable-v4",
+      "title": "DeepSeek resurfaces with cheap, capable V4PLUS: How to do a brand refresh with Claude DesignZach Mink, +4",
+      "link": "https://www.therundown.ai/p/deepseek-resurfaces-with-cheap-capable-v4",
+      "source": "The Rundown",
+      "summary": "PLUS: How to do a brand refresh with Claude Design",
+      "published_at": "2026-04-28T16:45:51.452555+00:00",
+      "is_saved": false,
+      "image_url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/da9ff7a7-d2bc-4093-a7d5-63f40b4c2e6a/83e1e1ff-a9d0-4e18-90bf-2528822c0238.png?t=1777244163"
+    },
+    {
+      "id": "rundown-openai-spud-dethrones-claude-on-the-frontier",
+      "title": "OpenAI's 'Spud' dethrones Claude on the frontierPLUS: Get a personal newspaper brief every morning with ClaudeZach Mink, +4",
+      "link": "https://www.therundown.ai/p/openai-spud-dethrones-claude-on-the-frontier",
+      "source": "The Rundown",
+      "summary": "PLUS: Get a personal newspaper brief every morning with Claude",
+      "published_at": "2026-04-28T16:45:53.054527+00:00",
+      "is_saved": false,
+      "image_url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/ffb9b6c0-4d15-464f-a2aa-10a72e697bdb/76de7417-10f0-438f-834a-16925314468a.png?t=1776984545"
+    },
+    {
+      "id": "rundown-anthropic-locked-down-mythos-leaks",
+      "title": "Anthropic's locked-down Mythos leaksPLUS: Use this two-step dictation strategy to write better docsZach Mink, +4",
+      "link": "https://www.therundown.ai/p/anthropic-locked-down-mythos-leaks",
+      "source": "The Rundown",
+      "summary": "PLUS: Use this two-step dictation strategy to write better docs",
+      "published_at": "2026-04-28T16:45:53.666246+00:00",
+      "is_saved": false,
+      "image_url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/abf739a8-5f00-44ef-8654-5f974d6fb7c4/fc6a42a0-c425-4894-8cc0-d5e7ab856735__1_.png?t=1776896116"
+    },
+    {
+      "id": "rundown-openai-reclaims-the-image-crown",
+      "title": "OpenAI reclaims the image crownPLUS: Build a daily command center with Claude Live ArtifactsZach Mink, +4",
+      "link": "https://www.therundown.ai/p/openai-reclaims-the-image-crown",
+      "source": "The Rundown",
+      "summary": "PLUS: Build a daily command center with Claude Live Artifacts",
+      "published_at": "2026-04-28T16:45:54.512489+00:00",
+      "is_saved": false,
+      "image_url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/d9b5cf96-70be-41bb-bdf7-1c40229f8f68/lfV2XWXg.jpeg?t=1776809845"
+    },
+    {
+      "id": "reddit-1sxtui9",
+      "title": "Is it reasonable to force AI companies to produce at least half of their electricity?",
+      "link": "https://reddit.com/r/artificial/comments/1sxtui9/is_it_reasonable_to_force_ai_companies_to_produce/",
+      "source": "Reddit",
+      "summary": "People are growingly becoming more affected by the surge of electricity needed to power these data centers, is it reasonable or even possible? Maybe im letting my imagination take a hold of me but I think it\u2019s crazy that all these people are ending up paying for things that they don\u2019t want a part of...",
+      "published_at": "2026-04-28T06:59:42+00:00",
+      "is_saved": false,
+      "image_url": "https://preview.redd.it/inz18z6kqvxg1.jpeg?auto=webp&s=7fe3820f6485e51519a55280bd54c69107c95a3e"
+    },
+    {
+      "id": "reddit-1sxka9a",
+      "title": "If AI is about to get 10x smarter, how do we prevent the internet from collapsing under synthetic noise?",
+      "link": "https://reddit.com/r/artificial/comments/1sxka9a/if_ai_is_about_to_get_10x_smarter_how_do_we/",
+      "source": "Reddit",
+      "summary": "Im all for acceleration. I think the faster we hit AGI the better. but theres a bottleneck nobody here talks about enough-training data.\n\nright now we are quietly poisoning the well. More than half of online content is already synthetic. bots talking to bots, articles written by AI, reddit threads g...",
+      "published_at": "2026-04-27T23:24:32+00:00",
+      "is_saved": false,
+      "image_url": ""
+    },
+    {
+      "id": "reddit-1sxt644",
+      "title": "open models keep catching up and the frontier keeps moving. at some point one of those has to stop",
+      "link": "https://reddit.com/r/artificial/comments/1sxt644/open_models_keep_catching_up_and_the_frontier/",
+      "source": "Reddit",
+      "summary": "a year ago there was a clear tier gap. now i'm less sure, but not in the way i expected.\n\nthe tasks where open-weight models have genuinely caught up are real: coding assistance, summarization, instruction following, solid day-to-day reasoning. for probably 70-80% of what most people actually use th...",
+      "published_at": "2026-04-28T06:20:56+00:00",
+      "is_saved": false,
+      "image_url": ""
+    },
+    {
+      "id": "reddit-1sxzwg8",
+      "title": "Google signs deal with Pentagon, allowing 'any lawful' use of AI models",
+      "link": "https://reddit.com/r/artificial/comments/1sxzwg8/google_signs_deal_with_pentagon_allowing_any/",
+      "source": "Reddit",
+      "summary": "https://preview.redd.it/hbbp7hn1cxxg1.png?width=811&amp;format=png&amp;auto=webp&amp;s=a633fe43837bf60e014afaa4c6cf3fe72a4976d3\n\nI feel like this was inevitable - governments would want to use AI models eventually.  \n  \n  \nWondering what are the inhumane or harmful ways the employees were protesting...",
+      "published_at": "2026-04-28T12:25:41+00:00",
+      "is_saved": false,
+      "image_url": "https://external-preview.redd.it/VQzkDP4MzWkwjZUPSOGbSUPTRUX9LocOTVs74gUGMOU.png?width=140&amp;height=73&amp;auto=webp&amp;s=baf2362db553f9dbcbc051c93a65b650f9fea13e"
+    },
+    {
+      "id": "reddit-1sxv0sh",
+      "title": "AI in Medicine - PLEASE give me your opinions good and bad for my journalism paper",
+      "link": "https://reddit.com/r/artificial/comments/1sxv0sh/ai_in_medicine_please_give_me_your_opinions_good/",
+      "source": "Reddit",
+      "summary": "Hi everyone!\n\nMy journalism professor is making us write a feature article with multiple interviews. The topic I got is the relationship between the healthcare and technology sectors in California. I am specifically focusing on how the push and pull between these two sectors is driving the rapid cor...",
+      "published_at": "2026-04-28T08:07:55+00:00",
+      "is_saved": false,
+      "image_url": ""
+    },
+    {
+      "id": "reddit-1sxelsd",
+      "title": "Agi the dream of the tech world",
+      "link": "https://reddit.com/r/artificial/comments/1sxelsd/agi_the_dream_of_the_tech_world/",
+      "source": "Reddit",
+      "summary": "What if they get their dream and the AGI, chooses general humanity above the elite....",
+      "published_at": "2026-04-27T19:51:10+00:00",
+      "is_saved": false,
+      "image_url": ""
+    },
+    {
+      "id": "reddit-1sy1ucu",
+      "title": "notebooklm pro's cinematic video now makes creepy cutoff heads, blank faces or back of head. ALL OF IT.  How come nobody seems to be saying anything?  When it started - the movies it makes are wonderful,  now it's all no face, not facing or blacked faces. Even cartoon images like below get it.",
+      "link": "https://reddit.com/r/artificial/comments/1sy1ucu/notebooklm_pros_cinematic_video_now_makes_creepy/",
+      "source": "Reddit",
+      "summary": "https://preview.redd.it/wv8a0pumw1xg1.png?width=1246&amp;format=png&amp;auto=webp&amp;s=ee432b16d20f49e2560b6612f1679ad475615432\n\nhttps://preview.redd.it/24um4humw1xg1.png?width=1272&amp;format=png&amp;auto=webp&amp;s=0decedd359a2d18f018d8d0bed564af28d4917d9\n\nhttps://preview.redd.it/z8arrhumw1xg1.pn...",
+      "published_at": "2026-04-28T13:43:07+00:00",
+      "is_saved": false,
+      "image_url": ""
+    },
+    {
+      "id": "reddit-1sy0xmk",
+      "title": "The One Substrate Failure Behind Every AI System in 2026",
+      "link": "https://reddit.com/r/artificial/comments/1sy0xmk/the_one_substrate_failure_behind_every_ai_system/",
+      "source": "Reddit",
+      "summary": "Every AI system in 2026 has the same substrate failure: interpretation forms before observation completes, then governs everything that follows.\n\nThat one mechanism produces every recurring problem you've encountered \u2014 instructions that decay by the fifth message, corrections that get deflected thro...",
+      "published_at": "2026-04-28T13:07:22+00:00",
+      "is_saved": false,
+      "image_url": "https://external-preview.redd.it/-XKcv-0pU1GJZlK8GOYjK_eOeK48viUiHdZP8eI5ZXo.jpeg?auto=webp&s=bb89d47668e62a9693287d48710f4d4cd7c4b079"
+    },
+    {
+      "id": "reddit-1sxfot8",
+      "title": "Project Aurelia \u2014 A 3-model architecture (80B + 13B + 9B) that physically reacts to my real-time heart rate via mmWave radar, spatial awareness via Lidar, and Vibration via Accelerometer. All on a Framework Desktop + eGPU",
+      "link": "https://reddit.com/r/artificial/comments/1sxfot8/project_aurelia_a_3model_architecture_80b_13b_9b/",
+      "source": "Reddit",
+      "summary": "Hey everyone,\n\nI\u2019ve been building a multi-agent system in my spare time, and I just open-sourced the repository. I was getting tired of the standard text-in/text-out chat paradigm and wanted to build a genuinely *situated* AI\u2014one that actually perceives the physical environment and my physiological ...",
+      "published_at": "2026-04-27T20:28:21+00:00",
+      "is_saved": false,
+      "image_url": ""
+    },
+    {
+      "id": "reddit-1sy58px",
+      "title": "Podcast on teaching AI empathy using brain signals",
+      "link": "https://reddit.com/r/artificial/comments/1sy58px/podcast_on_teaching_ai_empathy_using_brain_signals/",
+      "source": "Reddit",
+      "summary": "Podcast episode with Thorsten Zander, professor at Brandenburg University of Technology and co-founder of Zander Labs. He coined the concept of\u00a0*passive brain-computer interfaces*: devices that read brain signals to decode a user's mental state, non-invasively and without any effort on their part.\u00a0\n...",
+      "published_at": "2026-04-28T15:47:52+00:00",
+      "is_saved": false,
+      "image_url": "https://external-preview.redd.it/sMCCU2AekUY0l-2An69qS-vMGqrqHu61BNRI74JoUoo.png?auto=webp&s=aa715b1330741d68eafb1c83e40b26c8f4731d96"
+    }
+  ],
+  "metadata": {
+    "last_updated": "2026-04-28T16:46:49.974435+00:00",
+    "sources_queried": [
+      "The Rundown",
+      "Ben's Bites",
+      "Reddit"
+    ]
+  }
+}
